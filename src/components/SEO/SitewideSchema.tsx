@@ -124,7 +124,7 @@ const sitewideSchema = {
     {
       '@type': 'Service',
       '@id': 'https://yoananincoaching.com/coaching#private-service',
-      name: '6-Month Private Coaching',
+      name: 'Month-to-Month Private Coaching',
       serviceType: 'Private ADHD Business Coaching',
       url: 'https://yoananincoaching.com/coaching#private-offer',
       provider: {

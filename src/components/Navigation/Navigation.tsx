@@ -22,7 +22,7 @@ const navigationItems: NavigationItem[] = [
     sections: [
       { name: 'Is This You?', id: 'is-this-you' },
       { name: 'How I Help', id: 'how-i-help' },
-      { name: '6-Month 1:1 Coaching', id: 'private-offer' },
+      { name: 'Month-to-Month 1:1 Coaching', id: 'private-offer' },
       { name: 'FAQ', id: 'coaching-faq' }
     ]
   },

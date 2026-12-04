@@ -117,8 +117,8 @@ const coachingSchemas = [
     '@context': 'https://schema.org',
     '@type': 'Service',
     '@id': 'https://yoananincoaching.com/coaching#private-service',
-    name: '6-Month Private Coaching',
-    alternateName: '6-Month 1:1 ADHD Coaching Program',
+    name: 'Month-to-Month Private Coaching',
+    alternateName: 'Month-to-Month 1:1 ADHD Coaching',
     serviceType: 'Private ADHD Business Coaching',
     provider: { '@id': 'https://yoananincoaching.com/#person' },
     areaServed: [
@@ -133,12 +133,12 @@ const coachingSchemas = [
       audienceType: 'Women entrepreneurs over 35 with ADHD, diagnosed or self-identified',
     },
     description:
-      'Personalised ADHD coaching focused on task initiation, emotional regulation and business execution, with weekly private sessions. Coaching does not diagnose or treat ADHD.',
+      'Personalised ADHD coaching focused on task initiation, emotional regulation and business execution, with weekly 45-minute private Zoom sessions on a month-to-month basis, with no long-term commitment. Coaching does not diagnose or treat ADHD.',
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: '6-Month Private Coaching Inclusions',
+      name: 'Month-to-Month Private Coaching Inclusions',
       itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Weekly 60-minute private Zoom sessions' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Weekly 45-minute private Zoom sessions' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Personalised ADHD strategy and implementation support' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Between-session voice message / email support' } },
       ],
@@ -448,7 +448,7 @@ const Coaching: React.FC = () => {
               </div>
               <div className={styles.offerBody}>
                 <p className={styles.sectionKicker}>Work with me</p>
-                <h2 className={styles.offerTitle}>6-Month Private Coaching</h2>
+                <h2 className={styles.offerTitle}>Month-to-Month Private Coaching</h2>
                 <p className={styles.offerTagline}>
                   Weekly, personalised coaching for women entrepreneurs who are ready to build a business that works with
                   their brain, for good.
@@ -457,7 +457,7 @@ const Coaching: React.FC = () => {
                 <div className={styles.includedSummary}>
                   <h3>What is included</h3>
                   <ul className={styles.checklist}>
-                    <li>Weekly 60-minute private Zoom sessions (about 24 over 6 months)</li>
+                    <li>Weekly 45-minute private Zoom sessions</li>
                     <li>A personalised strategy built around your business and how you work</li>
                     <li>Session notes and action points within 24 hours of every call</li>
                     <li>Voice message / email support between sessions</li>
@@ -472,7 +472,7 @@ const Coaching: React.FC = () => {
                     Tailored to you and shared on your free discovery call, once we know what you need. No surprises and no
                     pressure.
                   </p>
-                  <p className={styles.investmentMeta}>6-month commitment · Weekly Zoom sessions · Limited availability</p>
+                  <p className={styles.investmentMeta}>Month to month · No long-term commitment · Limited availability</p>
                 </div>
                 <CallButton />
                 </div>
